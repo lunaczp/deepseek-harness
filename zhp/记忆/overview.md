@@ -8,7 +8,7 @@
 | 证据 | 源码 + 官方指南；权威见各包 README／`docs/architecture.md`／[mcp-memory](../../docs/user/guide/mcp-memory.zh.md) |
 
 > 证据约定：**实测** = 本机跑过；**源码** = 读仓库确认；**二手** = 外部文档；**推断** = 尚未验证。
-> **跳转**见 [05](../05-workspace-conventions.md)。心智 [1000](../1000-harness-mental-model.md)。目录 [README](./README.md)。
+> **跳转**见 [05](../05-workspace-conventions.md)。心智 [1000](../1000-harness-mental-model.md)。目录 [README](./README.md)。开源对照 [compare-oss](./compare-oss.md)。
 
 ## 一句话
 
@@ -142,4 +142,4 @@ settings／credentials／schedule 任务表等：宿主策略与调度状态；�
 
 1. session-reference 有界快照与「跨会话记忆」产品语义的边界实测。
 2. projection-cache 与「冷启动记忆恢复」时序（hydrate vs 全量 fold）。
-3. 与 Claude memdir／Codex memories 配置的逐项对照（可另开篇）。
+3. 与 Claude memdir／Codex memories 配置的逐项对照（可另开篇）。开源产品对照已见 [compare-oss](./compare-oss.md)。
