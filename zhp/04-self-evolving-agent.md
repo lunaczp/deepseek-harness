@@ -8,6 +8,8 @@
 | 记录者 | lead（DSH agent），负责把想法拆成可实现的形状 |
 | 所在位置 | `zhp/04-self-evolving-agent.md`（分支 `zhp`） |
 
+> Agent 评测业界结构与本仓测试／快照落点：[eval/](./eval/README.md)。
+
 ---
 
 ## 1. 意图（用户原话的还原）
