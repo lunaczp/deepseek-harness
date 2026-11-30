@@ -9,6 +9,7 @@
 
 > 证据约定：**实测** = 本机跑过；**源码** = 读仓库确认；**日志** = 系统/内核日志；**二手** = 外部文档；**推断** = 尚未验证。
 > **跳转**见 [05](./05-workspace-conventions.md)。Seam [19](./19-seam-and-service.md)；workflow 扇出 [28](./28-workflow.md)；jobs [18](./18-jobs.md)；scope [23](./23-scope.md)。
+> 多 Agent 专题（业界＋本仓）：[multi-agent/](./multi-agent/README.md)。
 
 ## 一句话
 

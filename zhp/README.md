@@ -71,6 +71,7 @@
 | `assets/` | 图与生成脚本 | 两张 PNG + SVG 源 + Python 生成器 |
 | [长程任务/](./长程任务/README.md) | 长程任务专题 | [overview](./长程任务/overview.md)：goal／jobs／压缩／恢复分层 |
 | [记忆/](./记忆/README.md) | Agent 记忆专题 | [overview](./记忆/overview.md)：窗口／Session／投影／指令／MCP／Host |
+| [multi-agent/](./multi-agent/README.md) | 多 Agent 协作专题 | [overview](./multi-agent/overview.md) 业界；[dsh](./multi-agent/dsh.md) 本仓 |
 | [../zhp-codex/](../zhp-codex/README.md) | 与 Codex 对照（独立目录） | 见 [dsh-vs-codex](../zhp-codex/dsh-vs-codex.md) |
 | [../zhp-claude/](../zhp-claude/README.md) | 与 Claude Code 对照（独立目录） | 见 [dsh-vs-claude-code](../zhp-claude/dsh-vs-claude-code.md) |
 | [../zhp-build/](../zhp-build/README.md) | 本机构建／打包（独立目录） | [unsigned DMG](../zhp-build/desktop-dmg-unsigned.md)；[web + CUA helper](../zhp-build/web-cua-helper.md) |
@@ -80,6 +81,7 @@
 想用「骨／肉／人」抓住整体设计 → **`1000`**（再叠 `01`／`08`）。
 想弄清长程任务（目标／推进／压缩／jobs／恢复）→ [长程任务/](./长程任务/README.md)。
 想弄清 Agent 记忆（短期窗口／会话账本／跨会话 MCP／指令）→ [记忆/](./记忆/README.md)。
+想弄清多 Agent 协作（拓扑／subagent／team）→ [multi-agent/](./multi-agent/README.md)。
 想快速了解结论 → 读 `00`。
 想知道 agent 怎么运转 → `01` + `02`。
 想弄清「运行时」一词在本仓／他框架指什么 → `52`（先扫；细节链回各篇）。
