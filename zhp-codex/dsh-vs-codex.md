@@ -88,4 +88,4 @@ DSH：[49](../zhp/49-deliverables-and-release.md)、[07](../zhp/07-startup.md)�
 2. 两边 resume／fork 对「未闭合 turn」策略的逐条差异（DSH「补账」[06](../zhp/06-session-and-resume.md) vs Codex rollout reconstruction）。
 3. Codex `code-mode` 与 DSH PTC 是否同构（待对照源码）。
 
-长程（thread／Stop hooks vs goal＋driver）专题：[长程任务/compare-claude-codex](../zhp/长程任务/compare-claude-codex.md)。
+长程对照：[长程任务/compare-claude-codex](../zhp/长程任务/compare-claude-codex.md)；Codex `/goal` 专篇：[长程任务/codex-goal](../zhp/长程任务/codex-goal.md)。
