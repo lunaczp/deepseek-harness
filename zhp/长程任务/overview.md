@@ -9,6 +9,7 @@
 
 > 证据约定：**实测** = 本机跑过；**源码** = 读仓库确认；**二手** = 外部文档；**推断** = 尚未验证。
 > **跳转**见 [05](../05-workspace-conventions.md)。心智总览 [1000](../1000-harness-mental-model.md)。目录说明 [README](./README.md)。
+> Goal 走读系列：[goal](./goal.md) → [goal-b](./goal-b.md) → [goal-c](./goal-c.md)。
 
 ## 一句话
 

@@ -9,6 +9,7 @@
 
 > 证据约定：**实测** = 本机跑过；**源码** = 读仓库确认；**日志** = 系统/内核日志；**二手** = 外部文档；**推断** = 尚未验证。
 > **跳转**见 [05](./05-workspace-conventions.md)。斜杠命令 [35](./35-commands.md)；计划模式对照 [33](./33-plan-mode.md)；定时任务对照 [37](./37-schedule.md)；subagent [29](./29-subagent.md)。
+> 长程专题拆解（create→round→complete／fold／崩溃）：[长程任务/goal](./长程任务/goal.md) · [goal-b](./长程任务/goal-b.md) · [goal-c](./长程任务/goal-c.md)。
 
 ## 一句话
 
