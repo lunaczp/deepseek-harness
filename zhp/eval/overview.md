@@ -5,9 +5,9 @@
 | 状态 | 学习中（公开文档归纳） |
 | 日期 | 2026-11-30 |
 | 基线 | DSH `zhp@2e463137d5` |
-| 证据 | **二手**：[Anthropic Demystifying evals](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)、[LangSmith Evaluation](https://docs.langchain.com/langsmith/evaluation)、agentic benchmark 严谨性文；本仓对照 [dsh](./dsh.md) |
+| 证据 | **二手**：[Anthropic](./anthropic.md)、[LangSmith](./langsmith.md)、[ABC／agentic-benchmark](./agentic-benchmark.md)；本仓对照 [dsh](./dsh.md) |
 
-> **跳转**见 [05](../05-workspace-conventions.md)。目录 [README](./README.md)。
+> **跳转**见 [05](../05-workspace-conventions.md)。目录 [README](./README.md)。分源深读：Anthropic／LangSmith／ABC 各一篇。
 
 ## 一句话
 
@@ -77,8 +77,16 @@
 
 本仓强在 **harness 行为回归**（snapshot／e2e／世界断言），弱在 **产品级能力榜**。分层落点 → [dsh](./dsh.md)。
 
+## 分源深读
+
+| 源 | 篇 |
+|---|---|
+| Anthropic 产品／研发手册 | [anthropic](./anthropic.md)（含 pass@k／pass^k） |
+| LangSmith 平台＋SDK | [langsmith](./langsmith.md)（含 online／轨迹） |
+| ABC 榜严谨性审计 | [agentic-benchmark](./agentic-benchmark.md) |
+
 ## 还没搞懂
 
-1. pass@k／pass^k 在 coding agent 报告里的选用惯例。
-2. 开源 agentic benchmark 清单与本仓 profile 可复用度。
-3. 在线 eval 与本仓 telemetry 的最小对接面。
+1. 开源 agentic benchmark 清单与本仓 profile 可复用度。
+2. 在线 eval 与本仓 telemetry 的最小对接面（见 [langsmith](./langsmith.md) 开放问）。
+3. 本仓若建能力 suite，ABC 三栏的最低勾选集。

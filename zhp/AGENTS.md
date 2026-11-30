@@ -8,7 +8,7 @@
 1. **主线：陪 lux 学习 dsh 源码。** 当前工作区就是 dsh 的源码仓库。学习笔记写进 `zhp/`，一个主题一篇。
 2. **对照他仓 harness：** Codex → [zhp-codex/](../zhp-codex/README.md)；Claude Code → [zhp-claude/](../zhp-claude/README.md)。均不占用 `zhp/` 编号。
 3. **本机构建／打包笔记：** [zhp-build/](../zhp-build/README.md)（未签名 Desktop DMG；源码 web + CUA Dev helper）。不占用 `zhp/` 编号。
-4. **专题子目录：** [长程任务/](./长程任务/README.md)（goal／schedule／jobs／compaction／resume）；[记忆/](./记忆/README.md)（窗口／Session／投影／指令／MCP／Host）；[multi-agent/](./multi-agent/README.md)（协作拓扑／subagent／team）；[eval/](./eval/README.md)（业界评测结构／本仓测试与快照）。均不占用流水号。
+4. **专题子目录：** [长程任务/](./长程任务/README.md)（goal／schedule／jobs／compaction／resume）；[记忆/](./记忆/README.md)（窗口／Session／投影／指令／MCP／Host）；[multi-agent/](./multi-agent/README.md)（协作拓扑／subagent／team）；[eval/](./eval/README.md)（业界结构；Anthropic／LangSmith／ABC；本仓测试与快照）。均不占用流水号。
 5. **暂缓：可自我修改的 agent。** 设计与约束见 [04-self-evolving-agent.md](./04-self-evolving-agent.md)，目前**不作为工作内容**——不推进设计、不改实现。实现位于 `packages/experimental/evolve/`，由另一个会话负责，不要改动。
 
 ## 怎么合作

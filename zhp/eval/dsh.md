@@ -7,7 +7,7 @@
 | 基线 | `zhp@2e463137d5` |
 | 证据 | 源码；权威 [docs/testing.md](../../docs/testing.md)、[snapshots/AGENTS.md](../../snapshots/AGENTS.md)、[session-snapshot](../../packages/test-support/session-snapshot/README.zh.md)、[llm-replay](../../packages/test-support/llm-replay/README.zh.md) |
 
-> 业界实践见 [overview](./overview.md)。目录 [README](./README.md)。评测 TCB：[04](../04-self-evolving-agent.md)。
+> 业界实践见 [overview](./overview.md)；分源 [anthropic](./anthropic.md)／[langsmith](./langsmith.md)／[agentic-benchmark](./agentic-benchmark.md)。目录 [README](./README.md)。评测 TCB：[04](../04-self-evolving-agent.md)。
 
 ## 一句话
 

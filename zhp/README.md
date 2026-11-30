@@ -72,7 +72,7 @@
 | [长程任务/](./长程任务/README.md) | 长程任务专题 | [overview](./长程任务/overview.md)：goal／jobs／压缩／恢复分层 |
 | [记忆/](./记忆/README.md) | Agent 记忆专题 | [overview](./记忆/overview.md)：窗口／Session／投影／指令／MCP／Host |
 | [multi-agent/](./multi-agent/README.md) | 多 Agent 协作专题 | [overview](./multi-agent/overview.md) 业界；[dsh](./multi-agent/dsh.md) 本仓 |
-| [eval/](./eval/README.md) | Agent 评测专题 | [overview](./eval/overview.md) 业界；[dsh](./eval/dsh.md) 本仓测试／快照 |
+| [eval/](./eval/README.md) | Agent 评测专题 | [overview](./eval/overview.md)；[anthropic](./eval/anthropic.md)／[langsmith](./eval/langsmith.md)／[ABC](./eval/agentic-benchmark.md)；[dsh](./eval/dsh.md) |
 | [../zhp-codex/](../zhp-codex/README.md) | 与 Codex 对照（独立目录） | 见 [dsh-vs-codex](../zhp-codex/dsh-vs-codex.md) |
 | [../zhp-claude/](../zhp-claude/README.md) | 与 Claude Code 对照（独立目录） | 见 [dsh-vs-claude-code](../zhp-claude/dsh-vs-claude-code.md) |
 | [../zhp-build/](../zhp-build/README.md) | 本机构建／打包（独立目录） | [unsigned DMG](../zhp-build/desktop-dmg-unsigned.md)；[web + CUA helper](../zhp-build/web-cua-helper.md) |
