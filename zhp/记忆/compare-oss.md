@@ -54,6 +54,7 @@
 - **长期**＝`BaseStore`；compile 时注入，节点内显式读写。
 - 刻意不把「什么值得记」产品化进框架（与旧 ConversationBufferMemory 分手）。
 - 窗口爆：trim／删消息／summarize——应用策略，非单一 Memory 产品。
+- 详解／与 Mem0 叠用：[langgraph-mem0](./langgraph-mem0.md)；Checkpointer 实现：[langgraph-checkpointer](./langgraph-checkpointer.md)。
 
 ### 3.2 Mem0
 
@@ -61,6 +62,7 @@
 - 写：抽取 → 去重／嵌入 →（平台）实体／图。
 - 读：语义＋关键词等融合后由应用塞进 prompt。
 - OSS 默认常 Qdrant＋SQLite；**图记忆等能力可能仅 Platform**——选型要读 fine print。
+- 与 LangGraph 结合：Checkpointer 管线程态，Mem0 管跨会话事实（见 [langgraph-mem0](./langgraph-mem0.md) §4）。
 
 ### 3.3 Letta／MemGPT
 

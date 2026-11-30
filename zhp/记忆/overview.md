@@ -8,7 +8,7 @@
 | 证据 | 源码 + 官方指南；权威见各包 README／`docs/architecture.md`／[mcp-memory](../../docs/user/guide/mcp-memory.zh.md) |
 
 > 证据约定：**实测** = 本机跑过；**源码** = 读仓库确认；**二手** = 外部文档；**推断** = 尚未验证。
-> **跳转**见 [05](../05-workspace-conventions.md)。心智 [1000](../1000-harness-mental-model.md)。目录 [README](./README.md)。开源对照 [compare-oss](./compare-oss.md)。
+> **跳转**见 [05](../05-workspace-conventions.md)。心智 [1000](../1000-harness-mental-model.md)。目录 [README](./README.md)。开源对照 [compare-oss](./compare-oss.md)；LangGraph／Mem0 [langgraph-mem0](./langgraph-mem0.md)；Checkpointer [langgraph-checkpointer](./langgraph-checkpointer.md)。
 
 ## 一句话
 
