@@ -102,3 +102,5 @@ DSH：[49](../zhp/49-deliverables-and-release.md)。Claude Code：`src/main.tsx`
 2. bridge 协议与 DSH Typert／Gateway 的职责对照。
 3. Claude Code hooks 与 DSH `hooks-*` 实验包、waterfall／bail 的事件级对照表。
 4. `code-mode`（Codex）／PTC（DSH）／Claude Code Agent／Team 工具的同构边界。
+
+长程（Stop／asyncRewake vs goal＋driver）专题：[长程任务/compare-claude-codex](../zhp/长程任务/compare-claude-codex.md)。
